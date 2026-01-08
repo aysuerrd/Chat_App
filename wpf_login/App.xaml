@@ -1,0 +1,8 @@
+﻿<Application x:Class="wpf_login.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:wpf_login">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
